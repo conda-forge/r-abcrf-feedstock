@@ -4,7 +4,7 @@
 
 package:
   name: r-abcrf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 9234ac1da41caf4caa935e10084fee8e88e9891432d7166c310a7b8502f437ef
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
